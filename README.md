@@ -1,0 +1,2 @@
+# bill.js
+divide payment 
